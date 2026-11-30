@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inbox — Demo Mail (fictional)</title>
+<meta name="description" content="Educational Gmail-style email simulator. All people, institutions and data are fictional.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%23d93025'/%3E%3Cpath d='M4 7l8 6 8-6' stroke='white' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header id="top">
+  <button class="ib" id="menuBtn" aria-label="Main menu" data-i="menu"></button>
+  <a class="logo" href="#inbox" aria-label="Demo Mail home"><span class="lg" data-i="mail"></span><span class="lt">Demo Mail</span></a>
+  <form id="sform" role="search" autocomplete="off">
+    <button class="ib" type="submit" aria-label="Search mail" data-i="search"></button>
+    <input id="q" type="search" placeholder="Search mail" aria-label="Search mail">
+    <button class="ib" type="button" id="opts" aria-label="Show search options" aria-expanded="false" data-i="sliders"></button>
+    <div id="adv" hidden>
+      <label>From<input id="a-from"></label><label>To<input id="a-to"></label>
+      <label>Subject<input id="a-sub"></label><label>Has the words<input id="a-words"></label>
+      <label>Search in<select id="a-in"><option value="">All Mail</option><option>inbox</option><option>sent</option><option>spam</option><option>trash</option></select></label>
+      <label>Date after<input id="a-after" type="date"></label><label>Date before<input id="a-before" type="date"></label>
+      <label class="chk"><input id="a-att" type="checkbox"> Has attachment</label>
+      <label class="chk"><input id="a-unr" type="checkbox"> Unread only</label>
+      <div class="advb"><button type="button" class="tbtn" id="a-clear">Clear</button><button type="submit" class="tbtn pri">Search</button></div>
+    </div>
+  </form>
+  <div class="tr">
+    <button class="ib" id="helpBtn" aria-label="Help &amp; search tips" data-i="help"></button>
+    <button class="ib" id="setBtn" aria-label="Settings" data-i="sliders"></button>
+    <button class="ib" id="appsBtn" aria-label="Apps and dashboards" data-i="grid"></button>
+    <button class="av me" id="avBtn" aria-label="Account menu">D</button>
+  </div>
+</header>
+<div id="wrap">
+  <nav id="side" aria-label="Mail navigation"></nav>
+  <main id="main" tabindex="-1"></main>
+</div>
+<div id="cmp-host"></div>
+<div id="shade"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
