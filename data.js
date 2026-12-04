@@ -11,20 +11,20 @@
   const addD = (d, n) => { const x = new Date(d); x.setDate(x.getDate() + n); return x; };
   const long = d => d.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
   const P = {
-    lb: { n: 'LearnBridge Institute', e: 'learn@learnbridge-institute' },
-    att: { n: 'LearnBridge Attendance', e: 'attendance@learnbridge-institute' },
-    pri: { n: 'Priya Menon', e: 'priya.menon@learnbridge-institute' },
-    roh: { n: 'Rohan Das', e: 'rohan.das@learnbridge-institute' },
-    test: { n: 'LearnBridge Assessments', e: 'assessments@learnbridge-institute' },
-    code: { n: 'CodeSprint Marathon', e: 'marathon@learnbridge-institute' },
-    prog: { n: 'LearnBridge Progress Desk', e: 'progress@learnbridge-institute' },
+    lb: { n: 'ISB Online EM', e: 'learn@online-em.isb.edu' },
+    att: { n: 'LearnBridge Attendance', e: 'attendance@online-em.isb.edu' },
+    pri: { n: 'Priya Menon', e: 'priya.menon@online-em.isb.edu' },
+    roh: { n: 'Rohan Das', e: 'rohan.das@online-em.isb.edu' },
+    test: { n: 'LearnBridge Assessments', e: 'assessments@online-em.isb.edu' },
+    code: { n: 'CodeSprint Marathon', e: 'marathon@online-em.isb.edu' },
+    prog: { n: 'LearnBridge Progress Desk', e: 'progress@online-em.isb.edu' },
     adm: { n: 'IIT Admissions', e: 'admissions@northstar-institute' },
     maya: { n: 'Maya Rao', e: 'maya.rao@-mail' },
     dad: { n: 'Suresh kumar', e: 'suresh.@-mail' },
     kab: { n: 'Kabir Shah', e: 'kabir.shah@-mail' },
     shr: { n: 'Shreya Kulkarni', e: 'shreya@orbitlabs' }
   };
-  const SIG = p => `\n\nWarm regards,\n${p.n}\n${p === P.adm ? 'Indian Institute of Technology, Guwahati ' : 'LearnBridge Institute · Pune '}`;
+  const SIG = p => `\n\nWarm regards,\n${p.n}\n${p === P.adm ? 'Indian Institute of Technology, Guwahati ' : 'ISB Online EM · Pune '}`;
   const E = []; let n = 0;
   function add(from, subject, body, date, o = {}) {
     const id = 'm' + (++n), mine = from === ME;
@@ -57,7 +57,7 @@
 
   /* ---------- Course: enrolment ---------- */
   add(P.lb, 'Your application has been accepted — Product Management with Generative & Agentic AI', `Hi Neha,\n\nCongratulations! Your application to the six-month programme "Product Management with Generative & Agentic AI" (cohort Feb–Jul 2025) has been accepted.\n\nNext steps:\n1. Pay the enrolment fee by January 15\n2. Complete your learner profile\n3. Join the orientation call on January 31${SIG(P.lb)}`, dt(2025, 1, 6, 10, 12), { labels: ['course'], imp: 1 });
-  add(P.lb, 'Payment received — receipt for enrolment fee', `Hello Neha,\n\nThank you. We have received your enrolment fee. Your receipt is attached for your records.${SIG(P.lb)}`, dt(2025, 1, 13, 15, 40), { labels: ['course'], cat: 'updates', attach: [{ name: 'Receipt-LB-1042.html', doc: 'receipt', arg: 'LearnBridge Institute|₹ 48,000' }] });
+  add(P.lb, 'Payment received — receipt for enrolment fee', `Hello Neha,\n\nThank you. We have received your enrolment fee. Your receipt is attached for your records.${SIG(P.lb)}`, dt(2025, 1, 13, 15, 40), { labels: ['course'], cat: 'updates', attach: [{ name: 'Receipt-LB-1042.html', doc: 'receipt', arg: 'ISB Online EM|₹ 48,000' }] });
   add(P.lb, 'Enrollment confirmed ✔ Welcome to the cohort', `Hi Neha,\n\nYou are officially enrolled. Programme dates: February 1 – July 31, 2025. Live sessions run on weekdays at 9:00 AM IST.\n\nYour enrollment confirmation is attached.${SIG(P.lb)}`, dt(2025, 1, 20, 11, 5), { labels: ['course'], imp: 1, attach: [{ name: 'Enrollment-Confirmation.html', doc: 'enrollment' }] });
   add(P.lb, 'Orientation call tomorrow — agenda and joining link', `Hello everyone,\n\nOrientation is tomorrow at 6:30 PM IST. We will cover the syllabus, how attendance works (check-in closes at 9:15 AM daily), the test series calendar and how to reach your mentor.\n\nPlease keep your learner ID handy.${SIG(P.lb)}`, dt(2025, 1, 30, 17, 2), { labels: ['course'] });
 
